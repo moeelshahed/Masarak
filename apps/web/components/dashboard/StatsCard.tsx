@@ -10,12 +10,16 @@ export default function StatsCard({
   icon,
 }: StatsCardProps) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
-      <div className="text-3xl">{icon}</div>
+    <div className="rounded-3xl border border-white/10 bg-white/10 p-6 backdrop-blur-xl transition duration-300 hover:-translate-y-2 hover:bg-white/15 hover:shadow-2xl">
+      <div className="text-4xl">{icon}</div>
 
-      <p className="mt-4 text-sm text-slate-500">{title}</p>
+      <p className="mt-5 text-sm text-slate-300">
+        {title}
+      </p>
 
-      <h3 className="mt-2 text-3xl font-bold text-slate-900">{value}</h3>
+      <h3 className="mt-2 text-4xl font-bold text-white">
+        {value}
+      </h3>
     </div>
   );
 }
